@@ -1,0 +1,433 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scenario>
+  <networks>
+    <network id="6" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="303.735107421875" y="354.81695556640625" lat="47.575941147651776" lon="-122.12823147041016" alt="2.0"/>
+    </network>
+    <network id="7" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="483.58111572265625" y="350.0" lat="47.57598493481728" lon="-122.12580809413951" alt="2.0"/>
+    </network>
+    <network id="12" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="367.7832946777344" y="649.1439208984375" lat="47.5732655825543" lon="-122.12736843842718" alt="2.0"/>
+    </network>
+    <network id="14" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="693.9393920898438" y="589.5926513671875" lat="47.57380694153253" lon="-122.12297357331748" alt="2.0"/>
+    </network>
+    <network id="15" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="746.4261474609375" y="733.8479614257812" lat="47.57249555922231" lon="-122.12226632849902" alt="2.0"/>
+    </network>
+    <network id="23" name="wlan23" icon="" canvas="1" type="WIRELESS_LAN">
+      <position x="859.2338256835938" y="1048.49462890625" lat="47.56963508560148" lon="-122.12074627557632" alt="2.0"/>
+    </network>
+    <network id="24" name="wlan24" icon="" canvas="1" type="WIRELESS_LAN">
+      <position x="736.0897827148438" y="34.89857482910156" lat="47.57884919522488" lon="-122.12240560821552" alt="2.0"/>
+    </network>
+    <network id="22" name="wlan22" icon="" canvas="1" type="WIRELESS_LAN">
+      <position x="879.2947998046875" y="901.7572021484375" lat="47.57096910467399" lon="-122.1204759593813" alt="2.0"/>
+    </network>
+  </networks>
+  <devices>
+    <device id="1" name="RouterCasa" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="646.8345336914062" y="89.06964111328125" lat="47.57835679337044" lon="-122.12360829853132" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="2" name="R1" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="239.0" y="85.0" lat="47.57839378558204" lon="-122.12910375845642" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="4" name="R4" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="134.0" y="253.83123779296875" lat="47.57685912195432" lon="-122.1305186050289" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="5" name="R2" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="486.4809875488281" y="236.74586486816406" lat="47.57701442879275" lon="-122.12576901915175" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="8" name="R3" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="397.1557922363281" y="490.9403991699219" lat="47.574703741038434" lon="-122.12697265197485" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="10" name="ServerDocker" icon="" canvas="1" type="" class="docker" image="-p 80:80 nginx-ubuntu-cdar:1.0" compose="" compose_name="">
+      <position x="808.0042724609375" y="259.51409912109375" lat="47.57680746437715" lon="-122.1214365799362" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+        <service name="StaticRoute"/>
+      </services>
+    </device>
+    <device id="13" name="R5" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="497.5645446777344" y="800.0548095703125" lat="47.57189368137482" lon="-122.12561967122018" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="16" name="R6" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="743.4981079101562" y="969.4400634765625" lat="47.57035379056926" lon="-122.12230578303925" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="17" name="PC3" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1058.8404541015625" y="929.2239379882812" lat="47.57071940171153" lon="-122.11805663029953" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="18" name="PC4" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1019.4937133789062" y="1053.0977783203125" lat="47.569593236906805" lon="-122.11858681697811" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="19" name="PC1" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1135.2044677734375" y="661.00146484375" lat="47.573157789257664" lon="-122.11702764588996" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="20" name="PC2" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1136.681396484375" y="795.5465698242188" lat="47.57193466541561" lon="-122.11700774467543" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="9" name="Admin" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="72.39359283447266" y="360.98919677734375" lat="47.57588504059378" lon="-122.13134873468624" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="3" name="PC-Casa" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="822.336181640625" y="89.66692352294922" lat="47.578351364192386" lon="-122.12124346134019" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="11" name="Server2" icon="/root/.coregui/icons/host.png" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="823.4666748046875" y="399.960205078125" lat="47.57553078399303" lon="-122.12122822825089" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="21" name="ServerA" icon="/root/.coregui/icons/host.png" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="999.9714965820312" y="566.7861938476562" lat="47.57401426527859" lon="-122.11884987356405" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+  </devices>
+  <links>
+    <link node1="1" node2="2">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:00"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:01"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="2" node2="4">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:02"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:03"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="2" node2="5">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:04"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:05"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="7" node2="10">
+      <iface1 id="2" name="veth7.2.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:08" ip4="10.13.0.5" ip4_mask="24"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="4" node2="6">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:07"/>
+      <iface2 id="0" name="veth6.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="13" node2="14">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:09"/>
+      <iface2 id="0" name="veth14.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="1" node2="24">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:18"/>
+    </link>
+    <link node1="15" node2="19">
+      <iface1 id="1" name="veth15.1.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:11" ip4="10.13.1.70" ip4_mask="27"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="6" node2="8">
+      <iface1 id="1" name="veth6.1.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:0b"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="3" node2="24">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:19" ip4="192.168.10.4" ip4_mask="24"/>
+    </link>
+    <link node1="13" node2="15">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:14"/>
+      <iface2 id="0" name="veth15.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="13" node2="16">
+      <iface1 id="3" name="eth3" mac="00:00:00:aa:00:0f"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:10"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="9" node2="6">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:16" ip4="10.13.1.163" ip4_mask="28"/>
+      <iface2 id="2" name="veth6.2.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="12" node2="13">
+      <iface1 id="1" name="veth12.1.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:12"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="17" node2="22">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:13" ip4="10.13.1.5" ip4_mask="26"/>
+    </link>
+    <link node1="15" node2="20">
+      <iface1 id="2" name="veth15.2.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:15" ip4="10.13.1.71" ip4_mask="27"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="5" node2="7">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:06"/>
+      <iface2 id="0" name="veth7.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="8" node2="12">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:0c"/>
+      <iface2 id="0" name="veth12.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="7" node2="8">
+      <iface1 id="1" name="veth7.1.1"/>
+      <iface2 id="1" name="eth1" mac="00:00:00:aa:00:0e"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="7" node2="11">
+      <iface1 id="3" name="veth7.3.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:1a" ip4="10.13.0.6" ip4_mask="24"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="18" node2="23">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:17" ip4="10.13.1.99" ip4_mask="28"/>
+    </link>
+    <link node1="16" node2="23">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:0d"/>
+    </link>
+    <link node1="16" node2="22">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:0a"/>
+    </link>
+    <link node1="14" node2="21">
+      <iface1 id="1" name="veth14.1.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:1b" ip4="10.13.1.115" ip4_mask="29"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+  </links>
+  <mobility_configurations>
+    <mobility_configuration node="24" model="basic_range">
+      <configuration name="range" value="1000"/>
+      <configuration name="bandwidth" value="54000000"/>
+      <configuration name="jitter" value="0"/>
+      <configuration name="delay" value="5000"/>
+      <configuration name="error" value="0.0"/>
+      <configuration name="promiscuous" value="0"/>
+    </mobility_configuration>
+    <mobility_configuration node="23" model="basic_range">
+      <configuration name="range" value="1000"/>
+      <configuration name="bandwidth" value="54000000"/>
+      <configuration name="jitter" value="0"/>
+      <configuration name="delay" value="5000"/>
+      <configuration name="error" value="0.0"/>
+      <configuration name="promiscuous" value="0"/>
+    </mobility_configuration>
+    <mobility_configuration node="22" model="basic_range">
+      <configuration name="range" value="1000"/>
+      <configuration name="bandwidth" value="54000000"/>
+      <configuration name="jitter" value="0"/>
+      <configuration name="delay" value="5000"/>
+      <configuration name="error" value="0.0"/>
+      <configuration name="promiscuous" value="0"/>
+    </mobility_configuration>
+  </mobility_configurations>
+  <service_configurations>
+    <service name="StaticRoute" node="1">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+ip addr add 192.168.10.1/24 dev eth0
+ip addr add 201.0.2.2/24 dev eth1
+ip route add default via 201.0.2.1 dev eth1
+iptables -t nat -A POSTROUTING  -o eth1 -j MASQUERADE
+iptables -t filter -A FORWARD -s 192.168.10.0/24 -j ACCEPT]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="2">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.1.1
+#ip route add 10.9.8.0/24 via 10.0.2.1
+#ip route add 3ffe:4::/64 via 2001:0:0:2::1
+#ip route add 10.9.8.0/24 via 10.0.3.1
+#ip route add 3ffe:4::/64 via 2001:0:0:3::1
+ip addr add 201.0.0.1/24 dev eth1
+ip addr add 201.0.1.1/24 dev eth2 
+ip addr add 201.0.2.1/24 dev eth0]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="4">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.2.1
+#ip route add 10.9.8.0/24 via 10.0.5.1
+#ip route add 3ffe:4::/64 via 2001:0:0:5::1
+ip addr add 10.13.1.161/28 dev eth1
+ip addr add 201.0.0.2/24 dev eth0
+ip route add 10.13.1.128/27 via 10.13.1.162 dev eth1
+ip route add 10.13.0.0/24 via 10.13.1.162 dev eth1
+ip route add 10.13.1.0/25 via 10.13.1.162 dev eth1
+ip route add default via 201.0.0.1 dev eth0
+iptables -t filter -A FORWARD -s 10.13.1.0/25 -j ACCEPT
+iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+iptables -t filter -A FORWARD -o eth0 -j REJECT]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="5">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.3.1
+#ip route add 10.9.8.0/24 via 10.0.4.1
+ip addr add 201.0.1.2/24 dev eth0
+ip addr add 10.13.0.1/24 dev eth1
+ip route add 10.13.1.160/28 via 10.13.0.2 dev eth1
+ip route add 10.13.1.0/25 via 10.13.0.2 dev eth1
+ip route add default via 201.0.1.1 dev eth0
+
+iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+#if
+iptables -t filter -A FORWARD -d 201.0.2.2 -j ACCEPT
+#if-else
+iptables -t filter -A FORWARD -s 10.13.0.0/24 -o eth0 -j ACCEPT
+
+iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j DNAT --to-destination 10.13.0.5:80
+
+#else
+iptables -t filter -A FORWARD -o eth0 -j REJECT]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="8">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.5.1
+#ip route add 10.9.8.0/24 via 10.0.4.1
+#ip route add 10.9.8.0/24 via 10.0.6.1
+ip addr add 10.13.1.162/28 dev eth0
+ip addr add 10.13.0.2/24 dev eth1
+ip addr add 10.13.1.129/27 dev eth2
+ip route add 10.13.1.0/25 via 10.13.1.130 dev eth2
+ip route add default via 10.13.1.161 dev eth0]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="10">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.13.0.1
+nginx]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="13">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.6.1
+#ip route add 10.9.8.0/24 via 10.0.7.1
+#ip route add 10.9.8.0/24 via 10.0.8.1
+#ip route add 10.9.8.0/24 via 10.0.9.1
+ip addr add 10.13.1.130/27 dev eth0
+ip addr add 10.13.1.121/30 dev eth3
+ip addr add 10.13.1.113/29 dev eth1
+ip addr add 10.13.1.65/27 dev eth2
+ip route add 10.13.1.0/26 via 10.13.1.122 dev eth3
+ip route add 10.13.1.96/28 via 10.13.1.122 dev eth3
+ip route add default via 10.13.1.129 dev eth0]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="16">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+ip addr add 10.13.1.1/26 dev eth1 
+ip addr add 10.13.1.97/28 dev eth2
+ip addr add 10.13.1.122/30 dev eth0
+ip route add default via 10.13.1.121 dev eth0]]></template>
+      </templates>
+    </service>
+  </service_configurations>
+  <session_origin lat="47.579166412353516" lon="-122.13232421875" alt="2.0" scale="150.0"/>
+  <session_options>
+    <configuration name="controlnet" value=""/>
+    <configuration name="controlnet0" value=""/>
+    <configuration name="controlnet1" value=""/>
+    <configuration name="controlnet2" value=""/>
+    <configuration name="controlnet3" value=""/>
+    <configuration name="controlnet_updown_script" value=""/>
+    <configuration name="enablerj45" value="1"/>
+    <configuration name="preservedir" value="0"/>
+    <configuration name="enablesdt" value="0"/>
+    <configuration name="sdturl" value="tcp://127.0.0.1:50000/"/>
+    <configuration name="ovs" value="0"/>
+    <configuration name="platform_id_start" value="1"/>
+    <configuration name="nem_id_start" value="1"/>
+    <configuration name="link_enabled" value="1"/>
+    <configuration name="loss_threshold" value="30"/>
+    <configuration name="link_interval" value="1"/>
+    <configuration name="link_timeout" value="4"/>
+    <configuration name="mtu" value="0"/>
+    <configuration name="checksums" value="0"/>
+  </session_options>
+  <session_metadata>
+    <configuration name="shapes" value="[{&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [37.14671968490874, 230.80631416872893, 389.2484461490922, 484.3975853285335], &quot;label&quot;: &quot;ADMINISTRACION&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#CFCFFF&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [187.5479719329835, 643.6509438386123, 187.5479719329835, 643.6509438386123], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [439.7864140146667, 210.8940173298314, 889.4232447643491, 506.4253833377023], &quot;label&quot;: &quot;DATACENTER&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#2fcfff&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [839.0824685703079, 515.8799572255996, 865.4169466972231, 537.33768015783], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [1036.1033792358176, 399.813183124041, 1036.1033792358176, 399.813183124041], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [277.2802678488156, 517.8306592953651, 495.7589014531986, 836.7704503155046], &quot;label&quot;: &quot;RED TRONCAL&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#12a778&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [548.427857774469, 948.9358202437226, 548.427857774469, 948.9358202437226], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [526.8311349665091, 528.5942707445389, 1173.4888763703354, 1106.977439166252], &quot;label&quot;: &quot;EMPRESA&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#ff8648&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [649.1057598567422, 9.997883000682036, 937.8096685546751, 150.4484331616735], &quot;label&quot;: &quot;CASA&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#7f4c78&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [1021.4731135332124, 142.32050781620282, 1021.4731135332124, 142.32050781620282], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [135.85436664816197, 25.27838265817808, 359.2097554717828, 159.87682658275304], &quot;label&quot;: &quot;ISP&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#ccd38e&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [115.99999998768168, 464.00000001988786], &quot;label&quot;: &quot;10.13.1.160/28&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 16, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [258.9999999752984, 281.0000000162617], &quot;label&quot;: &quot;10.13.1.161&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [298.99999998070723, 464.00000001988786], &quot;label&quot;: &quot;10.13.1.162&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [649.6969696792587, 484.90909092472805], &quot;label&quot;: &quot;10.13.0.0/24&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 16, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [542.6262626358036, 275.81818184781577], &quot;label&quot;: &quot;10.13.0.1&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [475.95959595200395, 458.6464646701325], &quot;label&quot;: &quot;10.13.0.2&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [357.77777777900866, 818.2424242669027], &quot;label&quot;: &quot;10.13.1.128/27&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 16, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [419.3939394130647, 774.8080808234945], &quot;label&quot;: &quot;10.13.1.130&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [436.5656565502253, 578.848484874804], &quot;label&quot;: &quot;10.13.1.129&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [171.9191919202571, 775.8181818387097], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [594.1414141195282, 1090.969696985928], &quot;label&quot;: &quot;10.13.1.0/25&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 16, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [211.31313131383206, 977.8383838471443], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [573.9393939573976, 671.7777777901833], &quot;label&quot;: &quot;10.13.1.113&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 10, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [616.363636366715, 787.9393939759257], &quot;label&quot;: &quot;10.13.1.65&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 10, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [566.8686868651021, 883.8989899227844], &quot;label&quot;: &quot;10.13.1.121&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 10, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [137.57575758044192, 960.6666666989425], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [774.9494949445478, 837.4343434556658, 1118.3838383772786, 984.909090947762], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#CFCFFF&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [774.9494949445478, 989.9595959711319, 1100.2020201843934, 1101.0707070786646], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#f483c8&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [822.4242424228835, 962.6868686963506], &quot;label&quot;: &quot;10.13.1.1&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 9, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [806.2626262476443, 1024.3030303222529], &quot;label&quot;: &quot;10.13.1.97&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 9, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [98.18181819423376, 1017.232323242037], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [669.8989899153748, 956.6262626470376], &quot;label&quot;: &quot;10.13.1.122&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 10, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [946.6666666605864, 849.5555555722239], &quot;label&quot;: &quot;10.13.1.0/26&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [937.5757575736676, 1005.1111111347559], &quot;label&quot;: &quot;10.13.1.96/28&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [600.2020201760471, 920.262626292948], &quot;label&quot;: &quot;10.13.1.120/30&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [560.8080807986687, 546.5252525424403, 891.1111110976892, 663.6969697090494], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#2f91ec&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [177.97979795331875, 930.3636363905164, 177.97979795331875, 930.3636363905164], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [829.4949494840802, 646.5252525533607], &quot;label&quot;: &quot;10.13.1.112/29&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [671.9191919303877, 685.9191919412425, 1002.2222222612934, 806.121212146666], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#cfcf86&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [254.7474747682397, 1061.6767676793106, 254.7474747682397, 1061.6767676793106], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [842.6262626268084, 790.969696998665], &quot;label&quot;: &quot;10.13.1.64/27&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [221.4141414115718, 208.14141415729125], &quot;label&quot;: &quot;201.0.0.2&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [234.54545453462748, 159.6565656628345], &quot;label&quot;: &quot;201.0.0.1&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [105.25252523155682, 158.6464646628509], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [135.55555552839206, 108.14141415126814], &quot;label&quot;: &quot;201.0.0.0/24&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [451.717171722561, 184.90909092739133], &quot;label&quot;: &quot;201.0.1.2&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 10, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [348.6868686606759, 126.3232323241857], &quot;label&quot;: &quot;201.0.1.1&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [333.53535352280767, 175.81818183896797], &quot;label&quot;: &quot;201.0.1.0/24&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [396.1616161501001, 41.47474749513393], &quot;label&quot;: &quot;201.0.2.0/24&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [326.464646453502, 72.78787881133908], &quot;label&quot;: &quot;201.0.2.1&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 10, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [573.9393939573976, 68.74747477382294], &quot;label&quot;: &quot;201.0.2.2&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 10, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [795.4609903373698, 134.75015414028385], &quot;label&quot;: &quot;192.168.10.0/24&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [684.5717697379647, 32.464407520634126], &quot;label&quot;: &quot;192.168.10.1&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 10, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [725.559643735443, 305.00406222445685], &quot;label&quot;: &quot;10.13.0.5/24&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 16, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;text&quot;, &quot;iconcoords&quot;: [977.4865697998822, 342.4807950440004], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}]"/>
+    <configuration name="edges" value="[]"/>
+    <configuration name="hidden" value="[]"/>
+    <configuration name="canvas" value="{&quot;gridlines&quot;: true, &quot;canvases&quot;: [{&quot;id&quot;: 1, &quot;wallpaper&quot;: null, &quot;wallpaper_style&quot;: 1, &quot;fit_image&quot;: false, &quot;dimensions&quot;: [1200, 1400]}]}"/>
+  </session_metadata>
+</scenario>

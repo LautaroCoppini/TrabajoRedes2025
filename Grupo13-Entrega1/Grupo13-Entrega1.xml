@@ -1,0 +1,389 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scenario>
+  <networks>
+    <network id="6" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="303.735107421875" y="354.81695556640625" lat="47.575941147651776" lon="-122.12823147041016" alt="2.0"/>
+    </network>
+    <network id="7" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="484.81695556640625" y="350.0" lat="47.57598493481728" lon="-122.12579144153219" alt="2.0"/>
+    </network>
+    <network id="12" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="367.7832946777344" y="649.1439208984375" lat="47.5732655825543" lon="-122.12736843842718" alt="2.0"/>
+    </network>
+    <network id="14" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="693.9393920898438" y="589.5926513671875" lat="47.57380694153253" lon="-122.12297357331748" alt="2.0"/>
+    </network>
+    <network id="15" name="Switch" icon="" canvas="1" type="SWITCH">
+      <position x="746.4261474609375" y="733.8479614257812" lat="47.57249555922231" lon="-122.12226632849902" alt="2.0"/>
+    </network>
+    <network id="23" name="wlan23" icon="" canvas="1" type="WIRELESS_LAN">
+      <position x="859.2338256835938" y="1048.49462890625" lat="47.56963508560148" lon="-122.12074627557632" alt="2.0"/>
+    </network>
+    <network id="24" name="wlan24" icon="" canvas="1" type="WIRELESS_LAN">
+      <position x="721.8734130859375" y="37.76639938354492" lat="47.578823127511306" lon="-122.12259716994737" alt="2.0"/>
+    </network>
+    <network id="22" name="wlan22" icon="" canvas="1" type="WIRELESS_LAN">
+      <position x="879.2947998046875" y="901.7572021484375" lat="47.57096910467399" lon="-122.1204759593813" alt="2.0"/>
+    </network>
+  </networks>
+  <devices>
+    <device id="1" name="RouterCasa" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="646.8345336914062" y="89.06964111328125" lat="47.57835679337044" lon="-122.12360829853132" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="2" name="R1" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="239.0" y="85.0" lat="47.57839378558204" lon="-122.12910375845642" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="4" name="R4" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="134.0" y="255.0" lat="47.5768484978344" lon="-122.1305186050289" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="5" name="R2" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="486.4809875488281" y="236.74586486816406" lat="47.57701442879275" lon="-122.12576901915175" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="8" name="R3" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="367.1557922363281" y="493.915283203125" lat="47.57467669804331" lon="-122.1273768938527" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="10" name="ServerDocker" icon="" canvas="1" type="" class="docker" image="ubuntu:latest" compose="" compose_name="">
+      <position x="805.981201171875" y="247.56434631347656" lat="47.57691608834428" lon="-122.12146384027409" alt="2.0"/>
+    </device>
+    <device id="13" name="R5" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="497.5645446777344" y="800.0548095703125" lat="47.57189368137482" lon="-122.12561967122018" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="16" name="R6" icon="" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="743.4981079101562" y="969.4400634765625" lat="47.57035379056926" lon="-122.12230578303925" alt="2.0"/>
+      <services>
+        <service name="StaticRoute"/>
+        <service name="IPForward"/>
+      </services>
+    </device>
+    <device id="17" name="PC3" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1058.8404541015625" y="929.2239379882812" lat="47.57071940171153" lon="-122.11805663029953" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="18" name="PC4" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1055.7254638671875" y="1051.928955078125" lat="47.56960386305364" lon="-122.11809860394959" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="19" name="PC1" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1135.2044677734375" y="662.541015625" lat="47.57314379365724" lon="-122.11702764588996" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="20" name="PC2" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1136.681396484375" y="795.5465698242188" lat="47.57193466541561" lon="-122.11700774467543" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="9" name="Admin" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="71.38349151611328" y="355.9386901855469" lat="47.57593095083678" lon="-122.13136234552803" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="3" name="PC-Casa" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="918.4164428710938" y="83.53956604003906" lat="47.578407060623896" lon="-122.11994880583272" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="11" name="Server2" icon="/root/.coregui/icons/host.png" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="823.4666748046875" y="399.960205078125" lat="47.57553078399303" lon="-122.12122822825089" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="21" name="ServerA" icon="/root/.coregui/icons/host.png" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="999.9714965820312" y="566.7861938476562" lat="47.57401426527859" lon="-122.11884987356405" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+  </devices>
+  <links>
+    <link node1="1" node2="2">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:00"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:01"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="2" node2="4">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:02"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:03"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="2" node2="5">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:04"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:05"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="5" node2="7">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:06"/>
+      <iface2 id="0" name="veth7.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="4" node2="6">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:07"/>
+      <iface2 id="0" name="veth6.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="7" node2="10">
+      <iface1 id="2" name="veth7.2.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:08" ip4="10.13.0.5" ip4_mask="24"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="6" node2="8">
+      <iface1 id="1" name="veth6.1.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:0b"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="13" node2="14">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:09"/>
+      <iface2 id="0" name="veth14.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="3" node2="24">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:19" ip4="192.168.10.4" ip4_mask="24"/>
+    </link>
+    <link node1="16" node2="23">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:0d"/>
+    </link>
+    <link node1="7" node2="8">
+      <iface1 id="1" name="veth7.1.1"/>
+      <iface2 id="1" name="eth1" mac="00:00:00:aa:00:0e"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="13" node2="16">
+      <iface1 id="3" name="eth3" mac="00:00:00:aa:00:0f"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:10"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="15" node2="19">
+      <iface1 id="1" name="veth15.1.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:11" ip4="10.13.1.70" ip4_mask="27"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="12" node2="13">
+      <iface1 id="1" name="veth12.1.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:12"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="13" node2="15">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:14"/>
+      <iface2 id="0" name="veth15.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="9" node2="6">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:16" ip4="10.13.1.130" ip4_mask="28"/>
+      <iface2 id="2" name="veth6.2.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="15" node2="20">
+      <iface1 id="2" name="veth15.2.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:15" ip4="10.13.1.71" ip4_mask="27"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="8" node2="12">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:0c"/>
+      <iface2 id="0" name="veth12.0.1"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="1" node2="24">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:18"/>
+    </link>
+    <link node1="18" node2="23">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:17" ip4="10.13.1.99" ip4_mask="28"/>
+    </link>
+    <link node1="7" node2="11">
+      <iface1 id="3" name="veth7.3.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:1a" ip4="10.13.0.6" ip4_mask="24"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="14" node2="21">
+      <iface1 id="1" name="veth14.1.1"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:1b" ip4="10.13.1.115" ip4_mask="29"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="17" node2="22">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:13" ip4="10.13.1.5" ip4_mask="26"/>
+    </link>
+    <link node1="16" node2="22">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:0a"/>
+    </link>
+  </links>
+  <mobility_configurations>
+    <mobility_configuration node="23" model="basic_range">
+      <configuration name="range" value="275"/>
+      <configuration name="bandwidth" value="54000000"/>
+      <configuration name="jitter" value="0"/>
+      <configuration name="delay" value="5000"/>
+      <configuration name="error" value="0.0"/>
+      <configuration name="promiscuous" value="0"/>
+    </mobility_configuration>
+    <mobility_configuration node="22" model="basic_range">
+      <configuration name="range" value="275"/>
+      <configuration name="bandwidth" value="54000000"/>
+      <configuration name="jitter" value="0"/>
+      <configuration name="delay" value="5000"/>
+      <configuration name="error" value="0.0"/>
+      <configuration name="promiscuous" value="0"/>
+    </mobility_configuration>
+    <mobility_configuration node="24" model="basic_range">
+      <configuration name="range" value="275"/>
+      <configuration name="bandwidth" value="54000000"/>
+      <configuration name="jitter" value="0"/>
+      <configuration name="delay" value="5000"/>
+      <configuration name="error" value="0.0"/>
+      <configuration name="promiscuous" value="0"/>
+    </mobility_configuration>
+  </mobility_configurations>
+  <service_configurations>
+    <service name="StaticRoute" node="1">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+ip addr add 192.168.10.1/24 dev eth0
+ip addr add 201.0.2.2/24 dev eth1]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="2">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.1.1
+#ip route add 10.9.8.0/24 via 10.0.2.1
+#ip route add 3ffe:4::/64 via 2001:0:0:2::1
+#ip route add 10.9.8.0/24 via 10.0.3.1
+#ip route add 3ffe:4::/64 via 2001:0:0:3::1
+ip addr add 201.0.0.1/24 dev eth1
+ip addr add 201.0.1.1/24 dev eth2 
+ip addr add 201.0.2.1/24 dev eth0]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="4">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.2.1
+#ip route add 10.9.8.0/24 via 10.0.5.1
+#ip route add 3ffe:4::/64 via 2001:0:0:5::1
+ip addr add 10.13.1.129/28 dev eth1
+ip addr add 201.0.0.2/24 dev eth0]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="5">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.3.1
+#ip route add 10.9.8.0/24 via 10.0.4.1
+ip addr add 201.0.1.2/24 dev eth0
+ip addr add 10.13.0.1/24 dev eth1]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="8">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.5.1
+#ip route add 10.9.8.0/24 via 10.0.4.1
+#ip route add 10.9.8.0/24 via 10.0.6.1
+ip addr add 10.13.1.131/28 dev eth0
+ip addr add 10.13.0.2/24 dev eth1
+ip addr add 10.13.1.129/27 dev eth2]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="13">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+#ip route add 10.9.8.0/24 via 10.0.6.1
+#ip route add 10.9.8.0/24 via 10.0.7.1
+#ip route add 10.9.8.0/24 via 10.0.8.1
+#ip route add 10.9.8.0/24 via 10.0.9.1
+ip addr add 10.13.1.130/27 dev eth0
+ip addr add 10.13.1.121/30 dev eth3
+ip addr add 10.13.1.113/29 dev eth1
+ip addr add 10.13.1.65/27 dev eth2]]></template>
+      </templates>
+    </service>
+    <service name="StaticRoute" node="16">
+      <templates>
+        <template name="staticroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by StaticRoute service (utility.py)
+# NOTE: this service must be customized to be of any use
+#       Below are samples that you can uncomment and edit.
+ip addr add 10.13.1.1/26 dev eth1 
+ip addr add 10.13.1.97/28 dev eth2
+ip addr add 10.13.1.122/30 dev eth0]]></template>
+      </templates>
+    </service>
+  </service_configurations>
+  <session_origin lat="47.579166412353516" lon="-122.13232421875" alt="2.0" scale="150.0"/>
+  <session_options>
+    <configuration name="controlnet" value=""/>
+    <configuration name="controlnet0" value=""/>
+    <configuration name="controlnet1" value=""/>
+    <configuration name="controlnet2" value=""/>
+    <configuration name="controlnet3" value=""/>
+    <configuration name="controlnet_updown_script" value=""/>
+    <configuration name="enablerj45" value="1"/>
+    <configuration name="preservedir" value="0"/>
+    <configuration name="enablesdt" value="0"/>
+    <configuration name="sdturl" value="tcp://127.0.0.1:50000/"/>
+    <configuration name="ovs" value="0"/>
+    <configuration name="platform_id_start" value="1"/>
+    <configuration name="nem_id_start" value="1"/>
+    <configuration name="link_enabled" value="1"/>
+    <configuration name="loss_threshold" value="30"/>
+    <configuration name="link_interval" value="1"/>
+    <configuration name="link_timeout" value="4"/>
+    <configuration name="mtu" value="0"/>
+    <configuration name="checksums" value="0"/>
+  </session_options>
+  <session_metadata>
+    <configuration name="shapes" value="[{&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [45.14671966503525, 241.806314159978, 397.248446136007, 495.39758530250595], &quot;label&quot;: &quot;ADMINISTRACION&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#CFCFFF&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [187.54797192199356, 643.6509438165991, 187.54797192199356, 643.6509438165991], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [439.7864140392713, 210.89401731882091, 889.423244795831, 506.42538330415175], &quot;label&quot;: &quot;DATACENTER&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#2fcfff&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [839.0824685497191, 515.8799572024795, 865.4169467068275, 537.3376801453089], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [1036.1033792066064, 399.8131831026301, 1036.1033792066064, 399.8131831026301], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [277.2802678647342, 517.8306592881913, 495.75890146445033, 836.7704503020627], &quot;label&quot;: &quot;RED TRONCAL&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#12a778&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [548.4278577786678, 948.9358202304886, 548.4278577786678, 948.9358202304886], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [530.8715390072621, 527.5841697167501, 1177.5292804207081, 1105.967338130285], &quot;label&quot;: &quot;EMPRESA&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#ff8648&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [646.9383131071115, 6.746712831711821, 935.6422217924509, 147.19726300295807], &quot;label&quot;: &quot;CASA&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#7f4c78&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [1021.4731135637679, 142.32050778867864, 1021.4731135637679, 142.32050778867864], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}, {&quot;canvas&quot;: 1, &quot;type&quot;: &quot;rectangle&quot;, &quot;iconcoords&quot;: [135.85436665063202, 25.278382645973405, 359.2097554646278, 159.87682656008442], &quot;label&quot;: &quot;ISP&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;#ccd38e&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 0, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}]"/>
+    <configuration name="edges" value="[]"/>
+    <configuration name="hidden" value="[]"/>
+    <configuration name="canvas" value="{&quot;gridlines&quot;: true, &quot;canvases&quot;: [{&quot;id&quot;: 1, &quot;wallpaper&quot;: null, &quot;wallpaper_style&quot;: 1, &quot;fit_image&quot;: false, &quot;dimensions&quot;: [1200, 1400]}]}"/>
+  </session_metadata>
+</scenario>
